@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./header/my-gf-i-mean-my-gif.gif" width="900" />
+  <img src="./header/my-gf-i-mean-my.gif" width="900" />
 </p>
 
 <!-- <h2 align="left">
