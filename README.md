@@ -91,7 +91,7 @@
   <img width="18" />
 
   <!-- Vercel -->
-  <img src="https://pnghdpro.com/wp-content/themes/pnghdpro/download/social-media-and-brands/vercel-logo-icon.png" style="height:38px;" alt="Vercel" />
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-YdYzCSXXRMAyGuTH0Sndeo9iGc_k4g7mpuqhwWkUnA&s=10" height="38" alt="Vercel" />
   <img width="18" />
 
   <!-- Streamlit -->
@@ -115,7 +115,7 @@
   <img width="18" />
 
   <!-- Laravel -->
-  <img src="https://camo.githubusercontent.com/0349f273e62dae47fcded4e815fb608f300c7e70d06dc22796ce15edd5984754/68747470733a2f2f63646e2e6a7364656c6976722e6e65742f67682f64657669636f6e732f64657669636f6e2f69636f6e732f6c61726176656c2f6c61726176656c2d6f726967696e616c2e737667" style="height:38px;" alt="Laravel" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" height="38" alt="Laravel" />
   <img width="18" />
 
   <!-- Ultralytics -->
